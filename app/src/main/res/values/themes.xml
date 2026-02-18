@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
 
-  <style name="Theme.FaceRecognition" parent="Theme.MaterialComponents.Light.NoActionBar" />
+    <style name="Theme.FaceRecognition" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="android:windowFullscreen">true</item>
+
+        <item name="colorPrimary">@color/purple_500</item>
+    </style>
+
 </resources>
